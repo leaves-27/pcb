@@ -47,7 +47,7 @@
     5.Plane->Polygon Connect Style -> PolygonConnect
     6.Manufacturing->BoardOutineClearance
     7.PlaceMent->Component Clearance
-    
+
 #### Eletrical->Clearance->clearance
     间距: 8mil
 
@@ -78,7 +78,54 @@
 ### 打孔
 ## 打缝合孔
 ## 铺铜
+1.选中
+2.Tools->Convert->第一个Create->双击板子中间->更改参数->repour
+2.重复上述
+
+### 更改参数
+    名称更改为GND
+    选中TopLayer
+    0.1
+    11
+    第二个
+    打勾
+
 ## 丝印
+# 丝印
+1.切换到丝印图层：Top overlay;
+2.隐藏其他图层：shift +s;
+3.设置字体；
+4.调整丝印方向；
+
+## 设置字体
+1.选中某个丝印；
+2.右键查找相似对象；
+3.在属性面板调整字体相关属性；
+
+### 需要修改的相关属性
+1.字的线宽：Stroke Width
+2.文本高度：Text Height
+3.字体类型：选Sans Serif
+4.字体位置：autoposition
+
+
+
+## 天线
+两面挖铜，正面不阻焊
+
+
+# 流程
+过孔
+铺铜
+DRC
+丝印
+
+CTtl+V、点击
+选中->右键->相似对象->更改
+
+
+
+
 
 
 

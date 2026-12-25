@@ -15,6 +15,10 @@
     drill drawing: 用于输出钻孔信息
     multi-layer: 是贯穿式焊盘与过孔的抽象层
 
+# 通用操作
+    撤销：Ctrl + Z;
+    反撤销：CTtrl+Y;
+
 # issue
     1.各层是用来干嘛的？
     2.软件的各种介绍
