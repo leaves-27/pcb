@@ -15,7 +15,7 @@
     drill drawing: 用于输出钻孔信息
     multi-layer: 是贯穿式焊盘与过孔的抽象层
 
-# 通用操作
+# 通用操作快捷键
     撤销：Ctrl + Z;
     反撤销：CTtrl+Y;
 

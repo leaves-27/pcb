@@ -75,20 +75,33 @@
 #### PlaceMent->Component Clearance
 
 ## 走线
+    线宽调整为20；
 ### 打孔
-## 打缝合孔
+
 ## 铺铜
-1.选中
-2.Tools->Convert->第一个Create->双击板子中间->更改参数->repour
-2.重复上述
+    1.选中
+    2.Tools->Convert->第一个Create->双击板子中间->更改参数->repour
+    2.重复上述
 
 ### 更改参数
-    名称更改为GND
-    选中TopLayer
-    0.1
-    11
-    第二个
-    打勾
+    1.名称：更改为GND
+    2.图层：更改为TopLayer
+    3.0.1
+    4.11
+    5.第二个
+    6.打勾
+
+## 打缝合孔
+过孔
+铺铜
+DRC
+盖油
+
+## DRC
+1.Tools
+2.design rule check
+3.Rules To Check下的Electrical和Routing全部打钩，其他全部不打钩。
+4.运行DRC
 
 ## 丝印
 # 丝印
@@ -115,10 +128,6 @@
 
 
 # 流程
-过孔
-铺铜
-DRC
-丝印
 
 CTtl+V、点击
 选中->右键->相似对象->更改
