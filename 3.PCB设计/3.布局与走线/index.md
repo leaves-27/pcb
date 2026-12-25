@@ -11,10 +11,25 @@
     7.常见元器件国产厂家与国外可替换厂家对照
 
 # PCB操作流程
-    1.设置板子大小：选中边框 -> D + Board shape -> defined from selected object;
-    2.设置原点位置：E - > Origin - > Set;
+    1.设置板子大小;
+    2.设置原点位置;
     3.根据原理图从上到下摆放元件；
     4.点击左下角矩形块，在弹出的弹框中隐藏元件符号（组件层对、机械层<除过机械1>）；
     5.走线-打孔-走线：topLayer用差分线，bottomLayer用单端线；常用打孔参数12/20；15/25
     6.铺铜：shift+S->tool->create region->xx;
+
+## 设置板子大小    
+    选中边框 -> D + Board shape -> defined from selected object;
+
+## 设置原点位置
+    E - > Origin - > Set;
+
+## 根据原理图从上到下摆放元件
+## 走线
+
+### 打孔
+## 打缝合孔
+## 铺铜
+## 丝印
+
 
