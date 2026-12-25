@@ -9,11 +9,11 @@
     overlay: 丝印
     solder: 阻焊
     layer: 
-    paste:
-    drill guide:
-    keep-out layer:
-    drill drawing:
-    multi-layer:
+    paste: 用于生成 SMT 钢网
+    drill guide: 用于输出钻孔信息
+    keep-out layer: 用于限定布线边界
+    drill drawing: 用于输出钻孔信息
+    multi-layer: 是贯穿式焊盘与过孔的抽象层
 
 # issue
     1.各层是用来干嘛的？
