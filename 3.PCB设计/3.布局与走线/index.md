@@ -26,14 +26,19 @@
     E - > Origin - > Set;
 
 ## 根据原理图从上到下摆放元件
-    晶振要靠近芯片
-    晶振和芯片之间要先放电容
-    天线的馈线要一条线
-    排针要稍微往里放放，不要太靠边。否则会对板子有磨损。
+    1.排针要稍微往里放放，不要太靠边。否则会对板子有磨损
+    2.晶振要靠近芯片
+    3.先过电容，再过晶振
+    4.天线的馈线要一条线
+    5.包络最小
 
 ## 走线前的准备工作
     1.设置规则
     2.图层隐藏： 点击左下角矩形块，在弹出的弹框中隐藏元件符号（组件层对、机械层<除过机械1>）
+
+### 删除走线
+    先点击选中一段，然后按TAB   
+
 ### 设置规则
     1.Eletrical->Clearance->clearance
     2.Routing->Width->Width
@@ -42,8 +47,10 @@
     5.Plane->Polygon Connect Style -> PolygonConnect
     6.Manufacturing->BoardOutineClearance
     7.PlaceMent->Component Clearance
+    
 #### Eletrical->Clearance->clearance
     间距: 8mil
+
 #### Routing->Width->Width
     线宽: 最小3mil,最大200mil,首选10mil
 
@@ -63,7 +70,7 @@
     通孔焊盘链接
     SMD Pad Connection
     Via Connection:
-    
+
 #### Manufacturing->BoardOutineClearance
 #### PlaceMent->Component Clearance
 
