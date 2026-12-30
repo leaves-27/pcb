@@ -289,7 +289,7 @@
 2.关联规则：Eletrical->Clearance->Clearance->新建规则->第一个all更改为custom query->输入within('rf')
 
 ###### 注意事项
-重新导入器件的时候，把withroom相关的勾选去掉。不然可能将现有的withroom区域的器件删掉，重新导入。
+    重新导入器件的时候，把withroom相关的勾选去掉。不然可能将现有的withroom区域的器件删掉，重新导入。
 
 #### 铺铜挖空
     机械1：板框和板槽的时候用。
