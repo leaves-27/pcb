@@ -14,6 +14,9 @@
 ## Can
     TVS：有单向导通和双向导通的，单向导通的成本低，双向成本高。 
 
+    铺铜管理器->
+    隐藏铺铜：tools->pour polyon ->shelve2
+
 ## Blue    
 ### 摆件
     1.晶振：晶振靠近芯片，单经过芯片需要先经过电容（因为这个电容是自举电容，其需要先给电容充电，然后电容才让晶振起振）；
@@ -25,10 +28,10 @@
     2.先走主要器件；
     3.主要划线需要练习的技巧：差分线、？？、画多边形铜块；
     4.线宽：普通线10mil、电源15-20mil(不同类型线之间线宽尽量有点差异).
-    5.within room、铺铜挖空、天线开窗、晶振、天线走线；
-#### within room    
-对特定区域进行调整：Design->Rules -> placement -> Room Definition 
+    5.within room、铺铜挖空、天线开窗、晶振摆放、天线走线；
 
+#### 调整间距
+使用within room对特定区域进行间距调整：Design->Rules -> placement -> Room Definition。具体操作：
 1.建新规则定义规则区域：双击、双击、定义、画区域范围、应用、确定
 2.关联规则：Eletrical->Clearance->Clearance->新建规则->第一个all更改为custom query->输入within('rf')
 
@@ -36,13 +39,12 @@
 重新导入器件的时候，把withroom相关的勾选去掉。不然可能将现有的withroom区域的器件删掉，重新导入。
 
 #### 铺铜挖空
-机械1：板框和板槽的时候用。
-机械15：铺铜挖空
+    机械1：板框和板槽的时候用。
+    机械15：铺铜挖空
 
-有两种方法：
-方法一：place Polygon Pour Cutout（没办法知道哪里画过哪里没画过）。
-方法二：place line
-
+    有两种方法：
+    方法一：place Polygon Pour Cutout（没办法知道哪里画过哪里没画过）。
+    方法二：place line
 
 ##### 方法一
 
@@ -58,10 +60,7 @@
 #### 开窗(即不盖焊油)
     1.图层切到Top Solder；
     2.画开窗区域：用Place->Fill在开窗区域画出相关区域即可。
-    3.查看效果: 切到Top Layer，按数字3。
-
-####    
-    
+    3.查看效果: 切到Top Layer，按数字3。 
 
 ## Led
     采样电阻走线开尔文
