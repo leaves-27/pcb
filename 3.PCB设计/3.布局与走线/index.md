@@ -198,7 +198,8 @@
     看元件3D : Shift + z;
     镜像：X\Y;
     走线的全部选中：先选中一小段，然后按Tab
-    高亮显示地：切到Top Solder,Ctrl + 鼠标左键点击地
+    高亮显示地：切到Top Solder,Ctrl + 鼠标左键点击
+    让元件高亮：shift + 鼠标悬浮;ctrl + 鼠标左键点击
 
 
 
