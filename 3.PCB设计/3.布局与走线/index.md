@@ -205,8 +205,6 @@
     高亮显示地：切到Top Solder,Ctrl + 鼠标左键点击
     让元件高亮：shift + 鼠标悬浮;ctrl + 鼠标左键点击
 
-
-
 ## Can
     隐藏铺铜：tools->pour polyon ->shelve2
 
