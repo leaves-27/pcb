@@ -27,6 +27,14 @@
     4.线宽：普通线10mil、电源15-20mil(不同类型线之间线宽尽量有点差异).
     5.within room、铺铜挖空、天线开窗、晶振、天线走线；
 #### within room    
+对特定区域进行调整：Design->Rules -> placement -> Room Definition 
+
+1.建新规则定义规则区域：双击、双击、定义、画区域范围、应用、确定
+2.关联规则：Eletrical->Clearance->Clearance->新建规则->第一个all更改为custom query->输入within('rf')
+
+###### 注意事项
+重新导入器件的时候，把withroom相关的勾选去掉。不然可能将现有的withroom区域的器件删掉，重新导入。
+
 #### 铺铜挖空
 机械1：板框和板槽的时候用。
 机械15：铺铜挖空
@@ -56,6 +64,7 @@
     
 
 ## Led
+    采样电阻走线开尔文
     
 
 ## Audio
