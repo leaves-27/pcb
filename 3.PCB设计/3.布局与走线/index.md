@@ -33,7 +33,8 @@
     1.Design -> import change from xx -> 在弹出的弹框中选中相关项->点击验证变更按钮 -> 点击执行变更按钮；
     2.删除room;
 
-## 根据原理图从上到下摆放元件
+## 摆件
+根据原理图从上到下摆放元件
     1.排针要稍微往里放放，不要太靠边。否则会对板子有磨损
     2.晶振要靠近芯片
     3.先过电容，再过晶振
@@ -41,8 +42,8 @@
     5.包络最小
 
 ## 走线前的准备工作
-    1.设置规则
-    2.图层隐藏： 点击左下角矩形块，在弹出的弹框中隐藏元件符号（组件层对、机械层<除过机械1>）
+    1.图层隐藏： 点击左下角矩形块，在弹出的弹框中隐藏元件（组件层、机械层<除过机械1>）
+    2.设置规则
 
 ### 删除走线
     先点击选中一段，然后按TAB   
@@ -50,13 +51,13 @@
 ### 设置规则
     打开设置规则面板：design-> rules 
     具体设置项：
-    1.设置间距：Eletrical->Clearance->clearance
-    2.Routing->Width->Width
+    1.间距：Eletrical->Clearance->clearance
+    2.线宽：Routing->Width->Width
     3.Routing->Routing Via Style -> RoutingVias
-    4.Differential Pairs Routing -> USB2  
-    5.Plane->Polygon Connect Style -> PolygonConnect
-    6.Manufacturing->BoardOutineClearance
-    7.PlaceMent->Component Clearance
+    4.差分对线宽/间距： Differential Pairs Routing -> USB2  
+    5.铜的链接方式：Plane->Polygon Connect Style -> PolygonConnect（通孔焊盘链接、贴片焊盘链接）
+    6.走线距离板边的最小间距：Manufacturing->BoardOutineClearance
+    7.元件间距：PlaceMent->Component Clearance
 
 #### Eletrical->Clearance->clearance
     最小间距: 8mil
