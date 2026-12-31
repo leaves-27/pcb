@@ -75,7 +75,7 @@
 ### 设置规则
     打开设置规则面板：design-> rules 
     具体设置项：
-    1.间距：Eletrical->Clearance->clearance
+    1.间距：Eletrical->Clearance->clearance。
     2.线宽：Routing->Width->Width
     3.Routing->Routing Via Style -> RoutingVias
     4.差分对线宽/间距： Differential Pairs Routing -> USB2  
@@ -84,29 +84,32 @@
     7.元件间距：PlaceMent->Component Clearance
 
 #### Eletrical->Clearance->clearance
-    最小间距: 8mil
-    勾选忽略焊盘间距
+    1.最小间距8mil；其他的根据需求调整；其他的包含的内容？
+    2.勾选忽略焊盘间距
 
 #### Routing->Width->Width
-    线宽: 最小3mil,最大200mil,首选10mil 
+    线宽: 最小3mil,最大200mil,默认10mil 
 
 #### Routing->Routing Via Style -> RoutingVias
     孔径内径：最小、最大、优先
     过孔外径：最小、最大、优先
 
-#### Differential Pairs Routing -> USB2
+#### Differential Pairs Routing
     最小宽度：8
     最小间隙：10
     最大宽度：8
     最大间隙：10
-    优选宽度：8
-    优先间隙：10
+    默认宽度：8
+    默认间隙：10
 
-#### Plane->Polygon Connect Style -> PolygonConnect    
+#### Plane->Polygon Connect Style -> PolygonConnect 
     在高级下设置：
     1.通孔焊盘链接: 第一个
     2.SMD Pad Connection: 
     3.Via Connection: 第二个
+
+##### 焊盘分类
+    按层属性分为表面贴装的焊盘和通孔焊盘    
 
 #### Manufacturing->BoardOutineClearance
     选中当前目录->新建规则
