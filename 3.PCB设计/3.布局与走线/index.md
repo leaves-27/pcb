@@ -288,11 +288,11 @@
     让元件高亮：shift + 鼠标悬浮;ctrl + 鼠标左键点击
 
 # 具体案例
-1.Can
-2.BlueTooth
-3.audio
-4.w5500
-5.STM32
+    1.Can
+    2.BlueTooth
+    3.audio
+    4.w5500
+    5.STM32
 
 ## Can
     隐藏铺铜：tools->pour polyon ->shelve2
