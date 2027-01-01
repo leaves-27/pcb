@@ -79,10 +79,9 @@
     2.线宽：Routing->Width->Width
     3.走线距离板边的最小间距：Manufacturing->BoardOutineClearance
     4.走线间距：Eletrical->Clearance->clearance。
-    
+    5.差分对线宽/间距： Differential Pairs Routing 
 
-    3.差分对线宽/间距： Differential Pairs Routing 
-    4.铜的链接方式：Plane->Polygon Connect Style -> PolygonConnect（通孔焊盘链接、贴片焊盘链接）
+    6.铜的链接方式：Plane->Polygon Connect Style -> PolygonConnect（通孔焊盘链接、贴片焊盘链接）
     
 
 #### 总体规则介绍
@@ -140,8 +139,6 @@ Hole:
 #### Routing->Routing Via Style -> RoutingVias
     孔径内径：最小、最大、优先
     过孔外径：最小、最大、优先
-
-
 
 #### Plane->Polygon Connect Style -> PolygonConnect 
     在高级下设置：
@@ -366,7 +363,6 @@ Hole:
 
 
 ## issue
-1.规则的具体参数是多少
 2.within room的操作
 3.补间隙的操作
 4.打地孔的孔和走线的孔的区别
