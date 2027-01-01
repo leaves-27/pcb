@@ -74,13 +74,16 @@
 ### 设置规则
     打开设置规则面板：design-> rules 
     具体设置项：
-    1.间距：Eletrical->Clearance->clearance。
+    1.元件间距：PlaceMent->Component Clearance
+
     2.线宽：Routing->Width->Width
-    3.Routing->Routing Via Style -> RoutingVias
-    4.差分对线宽/间距： Differential Pairs Routing -> USB2  
-    5.铜的链接方式：Plane->Polygon Connect Style -> PolygonConnect（通孔焊盘链接、贴片焊盘链接）
-    6.走线距离板边的最小间距：Manufacturing->BoardOutineClearance
-    7.元件间距：PlaceMent->Component Clearance
+    3.走线距离板边的最小间距：Manufacturing->BoardOutineClearance
+    4.走线间距：Eletrical->Clearance->clearance。
+    
+
+    3.差分对线宽/间距： Differential Pairs Routing 
+    4.铜的链接方式：Plane->Polygon Connect Style -> PolygonConnect（通孔焊盘链接、贴片焊盘链接）
+    
 
 #### 总体规则介绍
     这里包含如下十种规则：
@@ -106,6 +109,7 @@
 #### Eletrical->Clearance->clearance
     1.最小间距默认设为8mil；各部分间距可以根据需求调整，默认为8mil；
     2.勾选忽略焊盘间距
+
 ##### 各部分间距
 track: 直线走线
 arc：圆弧形走线
@@ -123,35 +127,37 @@ Hole:
 
 
 #### Routing->Width->Width
-    线宽: 最小3mil,最大200mil,默认10mil 
+    线宽: 最小3mil,最大200/400mil,默认10mil 
 
-#### Routing->Routing Via Style -> RoutingVias
-    孔径内径：最小、最大、优先
-    过孔外径：最小、最大、优先
-
-#### Differential Pairs Routing
+#### Routing->Differential Pairs Routing
     最小宽度：8
     最小间隙：10
     最大宽度：8
     最大间隙：10
     默认宽度：8
-    默认间隙：10
+    默认间隙：10    
+
+#### Routing->Routing Via Style -> RoutingVias
+    孔径内径：最小、最大、优先
+    过孔外径：最小、最大、优先
+
+
 
 #### Plane->Polygon Connect Style -> PolygonConnect 
     在高级下设置：
-    1.通孔焊盘链接: 第一个
-    2.SMD Pad Connection: 
-    3.Via Connection: 第二个
+    1.通孔焊盘链接: 十字连接
+    2.SMD Pad Connection: 全连接
+    3.Via Connection: 全连接
 
 ##### 焊盘分类
     按层属性分为表面贴装的焊盘和通孔焊盘    
 
 #### Manufacturing->BoardOutineClearance
     选中当前目录->新建规则
-    有企业标准按标准，没有默认15
+    有企业标准按标准，没有默认15mil
 
 #### PlaceMent->Component Clearance
-    最小水平间距改为0;
+    最小水平间距改为0,垂直水平间距为10;
 
 ## 走线
 ### 原则
